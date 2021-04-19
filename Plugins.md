@@ -1,3 +1,5 @@
+#### These are the plugins VapourNvim uses to make life a little bit better.
+
 * [nvim-colorizer.lua](https://github.com/norcalli/nvim-colorizer.lua)
 * [colorbuddy.nvim](https://github.com/tjdevries/colorbuddy.nvim)
 * [nvim-bufferline.lua](https://github.com/akinsho/nvim-bufferline.lua)
