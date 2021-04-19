@@ -1,4 +1,3 @@
-# Screenshots
 Here are some nice screenshots.
 
 ### Dashboard
