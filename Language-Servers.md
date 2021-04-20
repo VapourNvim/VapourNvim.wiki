@@ -25,5 +25,39 @@ pip install -U jedi-language-server
 
 ### YAML
 `npm install -g yaml-language-server`
-### Bash
-`npm i -g bash-language-server`
+
+### JSON
+`npm install -g vscode-json-languageserver`
+
+### Lua
+* You need to install ninja before you build the language server.
+```bash
+# MacOS
+brew install ninja
+# Arch Linux
+sudo pacman -S ninja
+```
+* Then clone the repo
+```bash
+mkdir ~/.config/nvim/ls/
+cd ~/.config/nvim/ls/
+git clone https://github.com/sumneko/lua-language-server
+cd lua-language-server
+git submodule update --init --recursive
+```
+
+* After cloning you need to build it
+```bash
+# MacOS
+rd/luamake
+ninja -f ninja/macos.ninja
+cd ../..
+./3rd/luamake/luamake rebuild
+# Linux
+cd 3rd/luamake
+ninja -f ninja/linux.ninja
+cd ../..
+./3rd/luamake/luamake rebuild
+```
+
+#### There you go! You have the language servers setup!
