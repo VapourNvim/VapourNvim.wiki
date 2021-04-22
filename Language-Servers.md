@@ -49,13 +49,18 @@ git submodule update --init --recursive
 * After cloning you need to build it
 ```bash
 # MacOS
-rd/luamake
-ninja -f ninja/macos.ninja
+cd 3rd/luamake
+compile/install.sh
 cd ../..
 ./3rd/luamake/luamake rebuild
 # Linux
 cd 3rd/luamake
-ninja -f ninja/linux.ninja
+compile/install.sh
+cd ../..
+./3rd/luamake/luamake rebuild
+# Windows
+cd 3rd/luamake
+compile/install.sh
 cd ../..
 ./3rd/luamake/luamake rebuild
 ```
