@@ -36,6 +36,7 @@ pip install -U jedi-language-server
 brew install ninja
 # Arch Linux
 sudo pacman -S ninja
+# choco install ninja
 ```
 * Then clone the repo
 ```bash
