@@ -29,6 +29,26 @@ pip install -U jedi-language-server
 ### JSON
 `npm install -g vscode-json-languageserver`
 
+### Ruby
+`gem install --user-install solargraph`
+
+### Vue
+`npm install -g vls`
+
+### PHP
+```bash
+mkdir ~/.config/nvim/ls/
+cd ~/.config/nvim/ls/
+git clone git@github.com:phpactor/phpactor
+cd phpactor
+composer install
+cd /usr/local/bin
+sudo ln -s ~/your/projects/phpactor/bin/phpactor phpactor
+```
+
+### Go
+`GO111MODULE=on go get golang.org/x/tools/gopls@latest`
+
 ### Lua
 * You need to install ninja before you build the language server.
 ```bash
@@ -36,7 +56,8 @@ pip install -U jedi-language-server
 brew install ninja
 # Arch Linux
 sudo pacman -S ninja
-# choco install ninja
+# Windows
+choco install ninja
 ```
 * Then clone the repo
 ```bash
