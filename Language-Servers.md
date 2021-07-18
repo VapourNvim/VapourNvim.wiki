@@ -5,7 +5,7 @@ You just need to install them.
 `npm i -g bash-language-server`
 
 ### CSS
-`npm install -g vscode-css-languageserver-bin`
+`npm install -g vscode-langservers-extracted`
 
 ### HTML
 `npm install -g vscode-langservers-extracted`
@@ -27,7 +27,7 @@ pip install -U jedi-language-server
 `npm install -g yaml-language-server`
 
 ### JSON
-`npm install -g vscode-json-languageserver`
+`npm install -g vscode-langservers-extracted`
 
 ### Ruby
 `gem install --user-install solargraph`
