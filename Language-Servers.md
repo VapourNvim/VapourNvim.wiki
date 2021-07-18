@@ -8,7 +8,7 @@ You just need to install them.
 `npm install -g vscode-css-languageserver-bin`
 
 ### HTML
-`npm install -g vscode-html-languageserver-bin`
+`npm install -g vscode-langservers-extracted`
 
 ### JavaScript and TypeScript
 `npm install -g typescript typescript-language-server`
