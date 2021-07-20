@@ -1,6 +1,3 @@
-User Configuration
-====================
-
 To allow custom user configurations edit the `./lua/vapour/user-config/init.lua` file.
 
 The order of loading is as follows:
