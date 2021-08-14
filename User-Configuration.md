@@ -1,10 +1,10 @@
-To allow custom user configurations edit the `~/.vapourrc.lua` file.
+To allow custom user configurations edit the `./lua/vapour/user-config/init.lua` file.
 
 The order of loading is as follows:
 
 - `./lua/vapour/init.lua`
 - `./lua/vapour/options.lua`
-- `~/.vapourrc.lua`
+- `./lua/vapour/user-config/init.lua`
 - `./lua/vapour/plugins/init.lua`
 - `./lua/vapour/keybindings/init.lua`
 
