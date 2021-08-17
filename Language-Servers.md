@@ -137,4 +137,4 @@ cd ../..
 ./3rd/luamake/luamake rebuild
 ```
 
-#### There you go! You have the language servers setup!
+#### You can find other language servers over [here](https://github.com/neovim/nvim-lspconfig/blob/master/CONFIG.md)
