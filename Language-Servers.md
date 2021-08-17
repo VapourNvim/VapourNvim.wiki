@@ -34,26 +34,55 @@ yarn global add typescript typescript-language-server
 ```
 
 ### Python
+* pyright
 ```sh
+# npm
 npm i -g pyright
+# yarn
+yarn global add pyright
+```
+* jedi-language-server
+```sh
+pip install -U jedi-language-server
+```
+* pylsp
+```sh
+pip install -U 'python-lsp-server[all]'
 ```
 
-
-
 ### VimL
-`npm install -g vim-language-server`
+```sh
+# npm
+npm install -g vim-language-server
+# yarn
+yarn global add vim-language-server
+```
 
 ### YAML
-`npm install -g yaml-language-server`
+```sh
+# npm
+npm install -g yaml-language-server
+# yarn
+yarn global add yaml-language-server
+```
 
 ### JSON
-`npm install -g vscode-langservers-extracted`
+```sh
+# npm
+npm install -g vscode-langservers-extracted
+# yarn
+yarn global add vscode-langservers-extracted
+```
 
 ### Ruby
 `gem install --user-install solargraph`
 
 ### Vue
-`npm install -g vls`
+```sh
+# npm
+npm install -g vls
+# yarn
+```
 
 ### PHP
 ```bash
