@@ -2,22 +2,42 @@ There are several preconfigured language servers out of the box.
 You just need to install them.
 
 ### Bash
-`npm i -g bash-language-server`
+```sh
+# npm
+npm i -g bash-language-server
+# yarn
+yarn global add bash-language-server
+```
 
 ### CSS
-`npm install -g vscode-langservers-extracted`
+```sh
+# npm
+npm install -g vscode-langservers-extracted
+# yarn
+yarn global add vscode-langservers-extracted
+```
 
 ### HTML
-`npm install -g vscode-langservers-extracted`
+```sh
+# npm
+npm install -g vscode-langservers-extracted
+# yarn
+yarn global add vscode-langservers-extracted
+```
 
 ### JavaScript and TypeScript
-`npm install -g typescript typescript-language-server`
+```sh
+# npm
+npm install -g typescript typescript-language-server
+# yarn
+yarn global add typescript typescript-language-server
+```
 
 ### Python
-```bash
+```sh
 npm i -g pyright
-pip install -U jedi-language-server
 ```
+
 
 
 ### VimL
