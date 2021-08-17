@@ -82,6 +82,7 @@ yarn global add vscode-langservers-extracted
 # npm
 npm install -g vls
 # yarn
+yarn global add vls
 ```
 
 ### PHP
@@ -100,7 +101,7 @@ sudo ln -s ~/your/projects/phpactor/bin/phpactor phpactor
 
 ### Lua
 * You need to install ninja before you build the language server.
-```bash
+```sh
 # MacOS
 brew install ninja
 # Arch Linux
@@ -109,7 +110,7 @@ sudo pacman -S ninja
 choco install ninja
 ```
 * Then clone the repo
-```bash
+```sh
 mkdir ~/.config/nvim/ls/
 cd ~/.config/nvim/ls/
 git clone https://github.com/sumneko/lua-language-server
@@ -118,7 +119,7 @@ git submodule update --init --recursive
 ```
 
 * After cloning you need to build it
-```bash
+```sh
 # MacOS
 cd 3rd/luamake
 compile/install.sh
