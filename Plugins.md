@@ -29,4 +29,4 @@
 * [hop.nvim](https://github.com/phaazon/hop.nvim)
 * [nvim-comment](https://github.com/terrortylor/nvim-comment)
 * [dial.nvim](https://github.com/monaqa/dial.nvim)
-* [format.nvim](github.com/lukas-reineke/format.nvim)
+* [format.nvim](https://github.com/lukas-reineke/format.nvim)
