@@ -131,10 +131,10 @@ compile/install.sh
 cd ../..
 ./3rd/luamake/luamake rebuild
 # Windows
-cd 3rd/luamake
-compile/install.sh
-cd ../..
-./3rd/luamake/luamake rebuild
+cd 3rd\luamake
+compile\install.bat
+cd ..\..
+3rd\luamake\luamake.exe rebuild
 ```
 
 #### You can find other language servers over [here](https://github.com/neovim/nvim-lspconfig/blob/master/CONFIG.md)
