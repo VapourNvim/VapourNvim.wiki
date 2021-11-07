@@ -10,23 +10,6 @@ The order of loading is as follows:
 
 This is important because this means that while Vapour's default options, config, etc... is loaded in we can easily modify it to our tastes.
 
-## Helpers
-
-There's helpers kind of spread throughout the project, which are outlined below.  These are also exposed to the user config, which will be demonstrated further on.
-
-Each item is a sub-property of the parent, so `file.create` is actually referenced as `Vapour.utils.file.create`.
-
-### Vapour.utils
-
-- `file.create` : Creates a file, taking in the path + filename
-- `file.exists` : True if the passed in file exists, false if not (simply checks to see if the file is readable)
-- `plugins.require` : If a plugin is being `require'...'`'ed then check to see if it's enabled, and if not or if the module isn't able to be loaded, return `nil` otherwise the module/plugin
-- `plugins.packadd` : If a plugin is lazy-loaded they must be passed in to `packadd!`, which this serves as a wrapper for
-- `plugins.exists` : Sugar to say `if not Vapour.utils.plugins.exists('something') then ... end` more often than not
-- `plugins.which_key` : Define a `which_key` mapping, often for plugins
-- `plugins.add_user` : For user-defined plugins, simply pass in like you would to Packer (`plugins.add_user {'some/plugin', {config...}}`) which can then be installed via `:PackerSync`
-- `plugins.require_if_installed` : Tries to laod in a module, and if it can't then if it's passed in as `<user>/<repo>` then it will add it to the list of user plugins
-
 ## How To Configure Vapour
 
 The defaults are sane, however below will illustrate different ways to customize Vapour.
@@ -182,3 +165,21 @@ vim.cmd[[colorscheme tokyonight]]
 ```
 
 You could also put this in `lua/vapour/user-config/theme.lua`, it's a matter of preference.
+
+## Helpers
+
+There's helpers kind of spread throughout the project, which are outlined below.  These are also exposed to the user config, which will be demonstrated further on.
+
+Each item is a sub-property of the parent, so `file.create` is actually referenced as `Vapour.utils.file.create`.
+
+### Vapour.utils
+
+- `file.create` : Creates a file, taking in the path + filename
+- `file.exists` : True if the passed in file exists, false if not (simply checks to see if the file is readable)
+- `plugins.require` : If a plugin is being `require'...'`'ed then check to see if it's enabled, and if not or if the module isn't able to be loaded, return `nil` otherwise the module/plugin
+- `plugins.packadd` : If a plugin is lazy-loaded they must be passed in to `packadd!`, which this serves as a wrapper for
+- `plugins.exists` : Sugar to say `if not Vapour.utils.plugins.exists('something') then ... end` more often than not
+- `plugins.which_key` : Define a `which_key` mapping, often for plugins
+- `plugins.add_user` : For user-defined plugins, simply pass in like you would to Packer (`plugins.add_user {'some/plugin', {config...}}`) which can then be installed via `:PackerSync`
+- `plugins.require_if_installed` : Tries to laod in a module, and if it can't then if it's passed in as `<user>/<repo>` then it will add it to the list of user plugins
+
