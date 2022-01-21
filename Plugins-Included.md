@@ -21,5 +21,17 @@ These are the plugins that are available in VapourNvim:
 * [tokyodark.nvim](https://github.com/tiagovla/tokyodark.nvim)
 * [dracula](https://github.com/dracula/vim)
 * [catppuccin](https://github.com/catppuccin/nvim)
+4. LSP and Autocomplete
+* [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
+* [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer)
+* [lspkind-nvim](https://github.com/onsails/lspkind-nvim)
+* [nvim-cmp](https://github.com/hrsh7th/nvim-cmp)
+* [cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp)
+* [cmp-buffer](https://github.com/hrsh7th/cmp-buffer)
+* [cmp-dictionary](https://github.com/uga-rosa/cmp-dictionary)
+* [nvim-autopairs](https://github.com/windwp/nvim-autopairs)
+* [schemastore.nvim](https://github.com/b0o/schemastore.nvim)
+
+
 
 
