@@ -8,7 +8,7 @@ These are the plugins that are available in VapourNvim:
 * [zen-mode.nvim](https://github.com/folke/zen-mode.nvim)
 * [twilight.nvim](https://github.com/folke/twilight.nvim)
 2. Treesitter Plugins
-* [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)
-* [nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow)
-* [nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag)
-* [nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag)
+  * [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)
+  * [nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow)
+  * [nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag)
+  * [nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag)
