@@ -166,6 +166,34 @@ vim.cmd[[colorscheme tokyonight]]
 
 You could also put this in `lua/vapour/user-config/theme.lua`, it's a matter of preference.
 
+## Custom options for language servers
+You can add your own configuration for any language server that you have installed using `nvim-lsp-installer`. For example if you want to update options for the `sumneko_lua` language server you can add this to your user config file:
+```lua
+Vapour.language_servers.sumneko_lua = {
+  config = function(opts)
+    opts = vim.tbl_deep_extend("force", {
+      settings = {
+        Lua = {
+          runtime = {version = 'LuaJIT', path = vim.split(package.path, ';')},
+          diagnostics = {globals = {'vim'}},
+          workspace = {
+            library = vim.api.nvim_get_runtime_file("", true),
+            checkThirdParty = false,
+            preloadFileSize = 10000
+          },
+          telemetry = {enable = false}
+        }
+      }
+
+    }, opts)
+    return opts
+  end
+}
+```
+
+## Configuring options for individual plugins
+You can find default options that are set for some plugins in the `~/.config/nvim/lua/vapour/init.lua` file. You can update the options in your user config file.
+
 ## Helpers
 
 There's helpers kind of spread throughout the project, which are outlined below.  These are also exposed to the user config, which will be demonstrated further on.
